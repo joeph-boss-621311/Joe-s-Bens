@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>News | Joe's Bens</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-logo">
+      <span class="logo-mark">JB</span>
+      <span class="logo-text">Joe's Bens</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="nav-home">Home</a>
+      <a href="models.html" class="nav-models">Models</a>
+      <a href="news.html" class="nav-news active">News</a>
+      <a href="gallary.html" class="nav-gallery">Gallery</a>
+      <a href="contact.html" class="nav-contact">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <button class="btn-outline">Sign In</button>
+      <button class="btn-primary">Join Garage</button>
+    </div>
+
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <nav class="drawer-panel">
+      <div class="drawer-header">
+        <div class="nav-logo">
+          <span class="logo-mark">JB</span>
+          <span class="logo-text">Joe's Bens</span>
+        </div>
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">&#x2715;</button>
+      </div>
+      <div class="drawer-links">
+        <a href="index.html" class="drawer-link">Home</a>
+        <a href="models.html" class="drawer-link">Models</a>
+        <a href="news.html" class="drawer-link active">News</a>
+        <a href="gallary.html" class="drawer-link">Gallery</a>
+        <a href="contact.html" class="drawer-link">Contact</a>
+      </div>
+      <div class="drawer-cta">
+        <button class="btn-outline" style="width:100%;justify-content:center;">Sign In</button>
+        <button class="btn-primary" style="width:100%;justify-content:center;">Join Garage</button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Hero -->
+  <section class="news-hero">
+    <div class="news-hero-inner">
+      <p class="news-hero-tag">JOE’S BENS • NEWSROOM</p>
+      <h1 class="news-hero-title">Mercedes News, <span>Curated Like a Weapon</span></h1>
+
+      <p class="news-hero-sub">
+        A clean feed for people who actually care about engineering, design, and performance.
+        You’ll find AMG updates, EQ moves, concepts, motorsport tech, and practical breakdowns without the noise.
+      </p>
+
+      <div class="news-hero-actions">
+        <a class="btn-primary" href="#breaking" data-scroll>Breaking Now</a>
+        <a class="btn-ghost" href="#top" data-scroll>Top Stories</a>
+        <a class="btn-outline" href="#brief" data-scroll>Weekly Brief</a>
+      </div>
+
+      <div class="news-ticker" aria-label="Trending ticker">
+        <span class="ticker-label">TRENDING</span>
+        <div class="ticker-track">
+          <div class="ticker-move">
+            <span>AMG hybrid cooling strategy</span><span>•</span>
+            <span>EQ range vs performance reality</span><span>•</span>
+            <span>Black Series rumors: next platform</span><span>•</span>
+            <span>Design language: lights + grille evolution</span><span>•</span>
+            <span>GT racing tech that becomes street tech</span><span>•</span>
+            <span>AMG hybrid cooling strategy</span><span>•</span>
+            <span>EQ range vs performance reality</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main layout -->
+  <main class="section news-layout">
+
+    <!-- BREAKING NOW -->
+    <section class="news-breaking" id="breaking">
+      <div class="section-header">
+        <h2>Breaking Now</h2>
+        <p>Fast updates and short reads. The “what’s happening” lane.</p>
+      </div>
+
+      <div class="breaking-strip">
+        <span class="breaking-pill">LIVE</span>
+        <p>
+          New post added: <strong>Thermal Management</strong> is becoming the real performance limiter in modern powertrains.
+          More power is easy. Keeping it alive, repeatable, and consistent is the war.
+        </p>
+        <span class="muted small">Updated: Jan 2026</span>
+      </div>
+
+      <div class="breaking-grid">
+        <article class="breaking-item">
+          <span class="badge">AMG</span>
+          <h3>AMG’s next-gen focus: repeatable performance</h3>
+          <p>
+            Expect more attention on cooling layouts, software management, and how long the car can maintain output,
+            not just a single “best case” number.
+          </p>
+          <div class="mini-meta"><span>3 min read</span><span>•</span><span>Engineering</span></div>
+        </article>
+
+        <article class="breaking-item">
+          <span class="badge">EV</span>
+          <h3>EQ performance: the real enemy is heat + weight</h3>
+          <p>
+            EVs can be brutally fast, but sustained driving exposes limits. Mercedes needs balance: battery density,
+            cooling, and packaging that still feels premium inside.
+          </p>
+          <div class="mini-meta"><span>4 min read</span><span>•</span><span>EQ / Tech</span></div>
+        </article>
+
+        <article class="breaking-item">
+          <span class="badge">Concept</span>
+          <h3>Design trend: cleaner lines, smarter lighting</h3>
+          <p>
+            Lighting signatures are becoming the identity. Thin DRLs, stronger rear graphics, and more “digital” surfaces
+            without losing Mercedes elegance.
+          </p>
+          <div class="mini-meta"><span>3 min read</span><span>•</span><span>Design</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="news-side">
+      <div class="side-card">
+        <h3>Quick Filters</h3>
+        <div class="filter-chips">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="amg">AMG</button>
+          <button class="chip" data-filter="ev">EV / EQ</button>
+          <button class="chip" data-filter="concept">Concept</button>
+          <button class="chip" data-filter="motorsport">Motorsport</button>
+          <button class="chip" data-filter="tech">Tech</button>
+        </div>
+        <p class="muted small">
+          Frontend filters for now. Later this becomes a real news system (categories, tags, and search).
+        </p>
+      </div>
+
+      <div class="side-card">
+        <h3>Editor’s Picks</h3>
+
+        <a class="pick-item" href="#">
+          <span class="pick-tag">AMG</span>
+          <span class="pick-title">Power is cheap. Consistency is expensive.</span>
+          <span class="pick-meta">6 min read</span>
+        </a>
+
+        <a class="pick-item" href="#">
+          <span class="pick-tag">EV</span>
+          <span class="pick-title">EQ performance: range, heat, and reality</span>
+          <span class="pick-meta">5 min read</span>
+        </a>
+
+        <a class="pick-item" href="#">
+          <span class="pick-tag">Concept</span>
+          <span class="pick-title">The next Mercedes face: what changes, what stays</span>
+          <span class="pick-meta">7 min read</span>
+        </a>
+      </div>
+
+      <div class="side-card">
+        <h3>Subscribe</h3>
+        <p class="muted">
+          One email per week. The best stories, trimmed, organized, and worth your time.
+        </p>
+        <form class="mini-subscribe" onsubmit="return false;">
+          <input type="email" placeholder="Email address" />
+          <button class="btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </aside>
+
+    <!-- TOP STORIES -->
+    <section class="news-top" id="top">
+      <div class="section-header">
+        <h2>Top Stories</h2>
+        <p>Bigger reads. More detail. The “sit down and absorb” lane.</p>
+      </div>
+
+      <div class="top-grid">
+        <article class="top-card news-card" data-tags="amg tech">
+          <div class="news-thumb" data-lightbox data-title="Cooling Wars: AMG GT63" style="background-image:url('assets/images/amggt63sep.jpg');"></div>
+          <div class="news-body">
+            <div class="news-meta">
+              <span class="badge">AMG</span><span class="muted">•</span><span class="muted">Tech</span>
+              <span class="news-date">Jan 2026</span>
+            </div>
+            <h3>Cooling Wars: The Hidden Battle Behind Modern Performance</h3>
+            <p>
+              Turbo heat, battery heat, brake heat, ambient temps, and software limits.
+              The cars that feel “strong” all day are the cars that win long-term.
+            </p>
+            <p class="muted small">
+              What we’re watching: radiator placement, intercooler strategy, airflow management, and how Mercedes tunes
+              power delivery under repeated load.
+            </p>
+            <div class="news-actions">
+              <a href="#" class="news-link">Read</a>
+              <button class="save-btn" type="button">Save</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="top-card news-card" data-tags="ev tech">
+          <div class="news-thumb" data-lightbox data-title="EQ Performance" style="background-image:url('assets/images/cls63amgs.jpg');"></div>
+          <div class="news-body">
+            <div class="news-meta">
+              <span class="badge">EV</span><span class="muted">•</span><span class="muted">EQ</span>
+              <span class="news-date">Jan 2026</span>
+            </div>
+            <h3>EQ Performance: Why “Fast” and “Long Range” Fight Each Other</h3>
+            <p>
+              Hard acceleration and sustained speed raise temperatures and drain the pack.
+              The best EVs manage heat first, then deliver power with discipline.
+            </p>
+            <p class="muted small">
+              What we’re watching: cell chemistry choices, cooling plate designs, charging curves, and how software protects
+              longevity without making the car feel “nerfed.”
+            </p>
+            <div class="news-actions">
+              <a href="#" class="news-link">Read</a>
+              <button class="save-btn" type="button">Save</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="top-card news-card" data-tags="concept design">
+          <div class="news-thumb" data-lightbox data-title="Concept Coupe Design Watch" style="background-image:url('assets/images/e63amgw212.jpg');"></div>
+          <div class="news-body">
+            <div class="news-meta">
+              <span class="badge">Concept</span><span class="muted">•</span><span class="muted">Design</span>
+              <span class="news-date">Jan 2026</span>
+            </div>
+            <h3>Concept Coupe Watch: What the Next Mercedes Shape Might Look Like</h3>
+            <p>
+              Expect cleaner surfaces, sharper lighting signatures, and more “digital” detailing without losing elegance.
+              Mercedes tends to evolve, not reinvent.
+            </p>
+            <p class="muted small">
+              What we’re watching: hood length, shoulder line, grille area, headlight height, rear width, and how the brand
+              keeps luxury identity while going aggressive.
+            </p>
+            <div class="news-actions">
+              <a href="#" class="news-link">Read</a>
+              <button class="save-btn" type="button">Save</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="top-card news-card" data-tags="motorsport amg">
+          <div class="news-thumb" data-lightbox data-title="Racing Tech — GLE63 AMG" style="background-image:url('assets/images/gle63s amg coupe.jpg');"></div>
+          <div class="news-body">
+            <div class="news-meta">
+              <span class="badge">Motorsport</span><span class="muted">•</span><span class="muted">AMG</span>
+              <span class="news-date">Jan 2026</span>
+            </div>
+            <h3>Racing Tech That Quietly Becomes Road Tech</h3>
+            <p>
+              Aero, cooling, brakes, sensors, data logging, and materials.
+              Motorsport isn’t just marketing, it’s R&amp;D with consequences.
+            </p>
+            <p class="muted small">
+              What we’re watching: downforce strategies, brake duct shapes, tire heat management, and how Mercedes translates
+              race lessons into something usable on the street.
+            </p>
+            <div class="news-actions">
+              <a href="#" class="news-link">Read</a>
+              <button class="save-btn" type="button">Save</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRESS ROOM -->
+    <section class="news-press" id="press">
+      <div class="section-header">
+        <h2>Press Room</h2>
+        <p>Official-style updates formatted like a real press page.</p>
+      </div>
+
+      <div class="press-grid">
+        <article class="press-item">
+          <div class="press-head">
+            <span class="badge">Official</span>
+            <span class="muted">Product Update</span>
+            <span class="press-date muted">Jan 2026</span>
+          </div>
+          <h3>Mercedes expands performance software capabilities</h3>
+          <p>
+            More adaptive drive modes, improved traction strategy, and smarter thermal protections are becoming standard
+            across performance trims. The shift is simple: software is now part of the drivetrain.
+          </p>
+        </article>
+
+        <article class="press-item">
+          <div class="press-head">
+            <span class="badge">Official</span>
+            <span class="muted">Design</span>
+            <span class="press-date muted">Jan 2026</span>
+          </div>
+          <h3>Lighting signatures take center stage</h3>
+          <p>
+            Mercedes design language is leaning into instantly recognizable lighting.
+            Expect stronger rear patterns, more precise headlight shapes, and cleaner body surfaces.
+          </p>
+        </article>
+
+        <article class="press-item">
+          <div class="press-head">
+            <span class="badge">Official</span>
+            <span class="muted">EV</span>
+            <span class="press-date muted">Jan 2026</span>
+          </div>
+          <h3>EQ lineup: efficiency upgrades before raw power</h3>
+          <p>
+            Improved efficiency means better real-world range and better sustained performance. If you can’t maintain speed
+            repeatedly, your peak number is just a flex.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- RUMOR RADAR -->
+    <section class="news-rumors" id="rumors">
+      <div class="section-header">
+        <h2>Rumor Radar</h2>
+        <p>Curated rumors with clarity. If it’s unconfirmed, we say so.</p>
+      </div>
+
+      <div class="rumor-grid">
+        <article class="rumor-card">
+          <span class="rumor-badge">Unconfirmed</span>
+          <h3>Next Black Series platform could go lighter, not just faster</h3>
+          <p>
+            The rumor is a sharper focus on weight reduction, aero efficiency, and repeatable laps. More power is easy.
+            Making it handle heat, tires, and braking for 10 laps is the real flex.
+          </p>
+          <div class="rumor-foot muted small">Confidence: Medium • Category: AMG</div>
+        </article>
+
+        <article class="rumor-card">
+          <span class="rumor-badge">Unconfirmed</span>
+          <h3>EQ performance trims may lean into better cooling and tire strategy</h3>
+          <p>
+            If Mercedes wants EV performance credibility, it needs sustained runs without dramatic power fade.
+            That usually means cooling upgrades and smarter traction logic under load.
+          </p>
+          <div class="rumor-foot muted small">Confidence: Medium • Category: EV/EQ</div>
+        </article>
+
+        <article class="rumor-card">
+          <span class="rumor-badge">Unconfirmed</span>
+          <h3>Design refresh could bring a “digital grille” look</h3>
+          <p>
+            The concept direction across the industry is cleaner fronts with lighting-led identity. If Mercedes does it,
+            expect it to look classy first, futuristic second.
+          </p>
+          <div class="rumor-foot muted small">Confidence: Low-Medium • Category: Design</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- WEEKLY BRIEF -->
+    <section class="news-brief" id="brief">
+      <div class="section-header">
+        <h2>Weekly Brief</h2>
+        <p>Longer editorial recap, written like a real newsroom summary.</p>
+      </div>
+
+      <article class="brief-card">
+        <h3>This Week in Mercedes: Performance Is Becoming a Systems Problem</h3>
+        <p>
+          The story across AMG and EQ is the same: modern performance is less about a single heroic number, and more about
+          the entire system working together. Power is easy to print. Making it repeatable is hard.
+        </p>
+        <p>
+          On the AMG side, the main pressure points are cooling and software logic under repeated load. You can build an engine
+          that produces insane output for a short burst, but a real performance car needs to deliver that output consistently
+          across heat cycles, traffic, hard driving, and real-world conditions. Expect more focus on airflow pathways, heat exchangers,
+          brake cooling, and torque management that feels natural to the driver.
+        </p>
+        <p>
+          On the EQ side, EV performance keeps running into physics: weight and temperature. The cars can launch like rockets, but
+          sustained aggression exposes limits. The “winning” EV isn’t the one with the biggest headline acceleration. It’s the one
+          that stays fast after multiple pulls, doesn’t overheat, doesn’t cook tires instantly, and still feels premium inside.
+        </p>
+        <p class="muted small">
+          This brief is placeholder text right now. Later, you’ll replace it with real posts, and this becomes your weekly anchor article.
+        </p>
+      </article>
+    </section>
+
+    <!-- EVENTS CALENDAR -->
+    <section class="news-events" id="events">
+      <div class="section-header">
+        <h2>Upcoming Watchlist</h2>
+        <p>Launches, reveals, races, and dates worth tracking.</p>
+      </div>
+
+      <div class="events-grid">
+        <div class="event-item">
+          <div class="event-date">
+            <span class="event-month">FEB</span>
+            <span class="event-day">12</span>
+          </div>
+          <div class="event-info">
+            <h3>Concept Reveal Window</h3>
+            <p class="muted">Keep an eye on design teasers and lighting signature reveals.</p>
+            <span class="muted small">Category: Concept / Design</span>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">
+            <span class="event-month">MAR</span>
+            <span class="event-day">03</span>
+          </div>
+          <div class="event-info">
+            <h3>AMG Tech Update</h3>
+            <p class="muted">Software updates, cooling notes, and performance package details.</p>
+            <span class="muted small">Category: AMG / Tech</span>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">
+            <span class="event-month">APR</span>
+            <span class="event-day">21</span>
+          </div>
+          <div class="event-info">
+            <h3>Motorsport Weekend</h3>
+            <p class="muted">Watch for aero and cooling developments in GT racing coverage.</p>
+            <span class="muted small">Category: Motorsport</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section class="news-video">
+      <div class="section-header">
+        <h2>Video Breakdown</h2>
+        <p>Quick, clean, and actually useful.</p>
+      </div>
+
+      <div class="video-box">
+        <div class="video-inner">
+          <video controls>
+            <source src="assets/videos/gtblack.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topics -->
+    <section class="news-topics">
+      <div class="section-header">
+        <h2>Deep Topics</h2>
+        <p>Organized reading so your brain doesn’t melt.</p>
+      </div>
+
+      <div class="topic-grid">
+        <a class="topic-card" href="#">
+          <h3>AMG Engineering</h3>
+          <p>Powertrains, cooling, chassis tuning, and what “feel” actually means.</p>
+          <span class="topic-meta">12 articles</span>
+        </a>
+
+        <a class="topic-card" href="#">
+          <h3>EQ &amp; Future Tech</h3>
+          <p>Battery strategy, software, efficiency, and performance EV truth.</p>
+          <span class="topic-meta">9 articles</span>
+        </a>
+
+        <a class="topic-card" href="#">
+          <h3>Design &amp; Concepts</h3>
+          <p>Lighting signatures, silhouettes, interiors, and the next brand identity.</p>
+          <span class="topic-meta">7 articles</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Big CTA -->
+    <section class="news-cta">
+      <div class="cta-card cta-card--news">
+        <div class="cta-content">
+          <h2>Get the Weekly Drop</h2>
+          <p>
+            One email. The best Mercedes news, properly curated. No useless noise.
+          </p>
+          <form class="cta-form" onsubmit="return false;">
+            <input type="email" placeholder="Enter your email" />
+            <button type="submit" class="btn-primary">Subscribe</button>
+          </form>
+          <p class="cta-small">If we spam you, we deserve jail.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <span class="logo-mark">JB</span>
+        <span class="logo-text">Joe's Bens</span>
+        <p>Unofficial hub for Mercedes-Benz masterpieces, curated for real enthusiasts.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Explore</h4>
+          <a href="models.html">Models</a>
+          <a href="news.html">News</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <a href="index.html#join">Join Garage</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Joe's Bens. Not affiliated with Mercedes-Benz.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" data-close></div>
+    <div class="lightbox-panel" role="dialog" aria-modal="true">
+      <button class="lightbox-close" type="button" aria-label="Close" data-close>&#x2715;</button>
+      <button class="lightbox-prev" type="button" aria-label="Previous">&#x2039;</button>
+      <div class="lightbox-media">
+        <img id="lightboxImage" alt="Image preview" />
+        <div class="lightbox-caption">
+          <span id="lightboxTitle"></span>
+          <span id="lightboxIndex"></span>
+        </div>
+      </div>
+      <button class="lightbox-next" type="button" aria-label="Next">&#x203A;</button>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="index.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="models.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="9" width="22" height="9" rx="2"/><path d="M4 9V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+      <span>Models</span>
+    </a>
+    <a href="news.html" class="bottom-nav-item active">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h8"/><rect x="2" y="3" width="20" height="18" rx="2"/></svg>
+      <span>News</span>
+    </a>
+    <a href="gallary.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <span>Gallery</span>
+    </a>
+    <a href="contact.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></svg>
+      <span>Contact</span>
+    </a>
+  </nav>
+</body>
+</html>

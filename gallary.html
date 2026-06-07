@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gallery | Joe's Bens</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-logo">
+      <span class="logo-mark">JB</span>
+      <span class="logo-text">Joe's Bens</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="nav-home">Home</a>
+      <a href="models.html" class="nav-models">Models</a>
+      <a href="news.html" class="nav-news">News</a>
+      <a href="gallery.html" class="nav-gallery active">Gallery</a>
+      <a href="contact.html" class="nav-contact">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <button class="btn-outline">Sign In</button>
+      <button class="btn-primary">Join Garage</button>
+    </div>
+
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <nav class="drawer-panel">
+      <div class="drawer-header">
+        <div class="nav-logo">
+          <span class="logo-mark">JB</span>
+          <span class="logo-text">Joe's Bens</span>
+        </div>
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">&#x2715;</button>
+      </div>
+      <div class="drawer-links">
+        <a href="index.html" class="drawer-link">Home</a>
+        <a href="models.html" class="drawer-link">Models</a>
+        <a href="news.html" class="drawer-link">News</a>
+        <a href="gallary.html" class="drawer-link active">Gallery</a>
+        <a href="contact.html" class="drawer-link">Contact</a>
+      </div>
+      <div class="drawer-cta">
+        <button class="btn-outline" style="width:100%;justify-content:center;">Sign In</button>
+        <button class="btn-primary" style="width:100%;justify-content:center;">Join Garage</button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Gallery Hero -->
+  <section class="gallery-hero">
+    <div class="gallery-hero-inner">
+      <p class="gallery-kicker">JOE’S BENS • GALLERY VAULT</p>
+      <h1 class="gallery-title">The Mercedes Archive, <span>Curated for Enthusiasts</span></h1>
+      <p class="gallery-sub">
+        A visual library of icons, rare builds, and modern weapons. From chrome-era classics to track-focused monsters.
+        This page is built to hold a lot of photos, so it’s organized like a museum. Enjoy responsibly.
+      </p>
+
+      <div class="gallery-actions">
+        <a class="btn-primary" href="#highlights" data-scroll>Gallery Highlights</a>
+        <a class="btn-ghost" href="#classic10" data-scroll>Top 10 Classics</a>
+        <a class="btn-outline" href="#modern10" data-scroll>Top 10 Modern</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="section gallery-layout">
+
+    <!-- SECTION 1: HIGHLIGHTS GRID -->
+    <section class="gallery-section" id="highlights">
+      <div class="section-header">
+        <h2>Gallery Highlights</h2>
+        <p>Big thumbnails, cinematic ratio, and enough room for your obsession.</p>
+      </div>
+
+      <div class="gallery-masonry">
+        <div class="gallery-tile tile-wide" data-lightbox data-title="AMG GT Black Series" style="background-image:url('assets/images/gtblack2.jpg')"></div>
+        <div class="gallery-tile" data-lightbox data-title="SLS AMG Gullwing" style="background-image:url('assets/images/300 sl gullwing.jpg')"></div>
+        <div class="gallery-tile" data-lightbox data-title="W204 C63 AMG" style="background-image:url('assets/images/c63leftsideview.png')"></div>
+        <div class="gallery-tile tile-tall" data-lightbox data-title="300SL Classic" style="background-image:url('assets/images/1952-Mercedes-Benz-300-S.jpg')"></div>
+        <div class="gallery-tile" data-lightbox data-title="SLS AMG Design Icon" style="background-image:url('assets/images/sl65amg.jpg')"></div>
+        <div class="gallery-tile tile-wide" data-lightbox data-title="AMG Track Setup" style="background-image:url('assets/images/amggt63sep.jpg')"></div>
+      </div>
+
+      <p class="muted small gallery-note">
+        Tip: you can add as many tiles as you want. Just duplicate a <code>.gallery-tile</code> and change the image path.
+      </p>
+    </section>
+
+    <!-- SECTION 2: TOP 10 CLASSIC -->
+    <section class="gallery-section" id="classic10">
+      <div class="section-header">
+        <h2>Top 10 Classics</h2>
+        <p>Old-school Mercedes that built the legend. Elegant, over-engineered, and timeless.</p>
+      </div>
+
+      <div class="rank-grid">
+
+        <article class="rank-card">
+          <div class="rank-num">01</div>
+          <div class="rank-media" data-lightbox data-title="300SL Gullwing (W198)" style="background-image:url('assets/images/300 sl gullwing.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz 300SL Gullwing (W198)</h3>
+            <p class="rank-desc">
+              The icon. Lightweight engineering, race-born DNA, and doors that turned it into a rolling legend.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1954–1957</li>
+              <li><strong>Why it matters:</strong> Motorsport tech for the street</li>
+              <li><strong>Signature:</strong> Gullwing doors + spaceframe</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">02</div>
+          <div class="rank-media" data-lightbox data-title="W116 S-Class" style="background-image:url('assets/images/1969-Mercedes-Benz-280SE-1.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz W116 S-Class (First “S-Class”)</h3>
+            <p class="rank-desc">
+              The blueprint for modern luxury sedans: safety, presence, and that bank-vault build quality.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1972–1980</li>
+              <li><strong>Why it matters:</strong> defined luxury sedan standards</li>
+              <li><strong>Signature:</strong> comfort + engineering discipline</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">03</div>
+          <div class="rank-media" data-lightbox data-title="Mercedes-Benz W123" style="background-image:url('assets/images/1971-Mercedes-280-SE-Dave-Coulthard-RM-Sothebys.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz W123</h3>
+            <p class="rank-desc">
+              The “it will outlive you” Mercedes. Built like a tank and loved worldwide for reliability.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1976–1986</li>
+              <li><strong>Why it matters:</strong> durability legend</li>
+              <li><strong>Signature:</strong> comfort + unstoppable drivetrain</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">04</div>
+          <div class="rank-media" data-lightbox data-title="190E W201" style="background-image:url('assets/images/1936-Mercedes-Benz-540K-Special-Roadster.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz 190E (W201)</h3>
+            <p class="rank-desc">
+              Small, sharp, and influential. The car that helped define Mercedes handling in a compact form.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1982–1993</li>
+              <li><strong>Why it matters:</strong> precision chassis + motorsport heritage</li>
+              <li><strong>Signature:</strong> timeless boxy stance</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">05</div>
+          <div class="rank-media" data-lightbox data-title="Mercedes-Benz 600 (W100)" style="background-image:url('assets/images/Mercedes-280SL-Pagoda.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz 600 (W100)</h3>
+            <p class="rank-desc">
+              The luxury boss car. Overbuilt, complex, and designed for presidents and legends.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1963–1981</li>
+              <li><strong>Why it matters:</strong> peak old-school luxury engineering</li>
+              <li><strong>Signature:</strong> presence + hydraulic systems</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">06</div>
+          <div class="rank-media" data-lightbox data-title="280SL Pagoda" style="background-image:url('assets/images/Mercedes-Benz-300-S.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz 280SL “Pagoda” (W113)</h3>
+            <p class="rank-desc">
+              Clean design, perfect proportions, and a roofline that became its nickname forever.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1963–1971</li>
+              <li><strong>Why it matters:</strong> design icon + driveable classic</li>
+              <li><strong>Signature:</strong> “Pagoda” roof shape</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">07</div>
+          <div class="rank-media" data-lightbox data-title="W124 E-Class Legend" style="background-image:url('assets/images/ssk.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz W124 (E-Class Legend)</h3>
+            <p class="rank-desc">
+              The most respected “modern classic.” Comfortable, reliable, and engineered like it had no budget limit.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1984–1997</li>
+              <li><strong>Why it matters:</strong> peak durability + refinement</li>
+              <li><strong>Signature:</strong> timeless sedan proportions</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">08</div>
+          <div class="rank-media" data-lightbox data-title="CLK GTR Homologation" style="background-image:url('assets/images/1992-Mercedes-300-CE-AMG-Hammer-2-Cropped.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz CLK GTR (Homologation Monster)</h3>
+            <p class="rank-desc">
+              Basically a race car pretending to be street-legal. Rare, violent, and legendary.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1997–1999</li>
+              <li><strong>Why it matters:</strong> racing history + rarity</li>
+              <li><strong>Signature:</strong> endurance racing silhouette</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">09</div>
+          <div class="rank-media" data-lightbox data-title="Mercedes-Benz C111 Experimental" style="background-image:url('assets/images/mercedes-benz-300d-adenauer.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz C111 (Experimental Series)</h3>
+            <p class="rank-desc">
+              A rolling lab. Wild shapes, rotary dreams, and tech experiments that influenced future design.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1969–1979 (prototype era)</li>
+              <li><strong>Why it matters:</strong> innovation + future vision</li>
+              <li><strong>Signature:</strong> concept styling + experiments</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">10</div>
+          <div class="rank-media" data-lightbox data-title="W126 S-Class" style="background-image:url('assets/images/1955-mercedes-300-slr-uhlenhaut-coupe.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-Benz W126 S-Class</h3>
+            <p class="rank-desc">
+              Classic S-Class dominance: comfort, status, and a design that still looks expensive today.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 1979–1991</li>
+              <li><strong>Why it matters:</strong> luxury benchmark for decades</li>
+              <li><strong>Signature:</strong> elegant, understated power</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: TOP 10 MODERN -->
+    <section class="gallery-section" id="modern10">
+      <div class="section-header">
+        <h2>Top 10 Modern</h2>
+        <p>Modern Mercedes that hit hard: performance, design, tech, or pure presence.</p>
+      </div>
+
+      <div class="rank-grid">
+
+        <article class="rank-card">
+          <div class="rank-num">01</div>
+          <div class="rank-media" data-lightbox data-title="AMG GT Black Series" style="background-image:url('assets/images/gtblack2.jpg')"></div>
+          <div class="rank-body">
+            <h3>AMG GT Black Series</h3>
+            <p class="rank-desc">
+              The extreme one. Aero-heavy, brutally focused, and built to hunt lap times.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 2020–2022</li>
+              <li><strong>Why it matters:</strong> AMG’s peak track engineering</li>
+              <li><strong>Signature:</strong> active aero + downforce madness</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">02</div>
+          <div class="rank-media" data-lightbox data-title="Mercedes-AMG SLS AMG" style="background-image:url('assets/images/sl65amg.jpg')"></div>
+          <div class="rank-body">
+            <h3>Mercedes-AMG SLS AMG</h3>
+            <p class="rank-desc">
+              The modern gullwing icon. A timeless design with one of the greatest V8 soundtracks ever.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 2010–2015</li>
+              <li><strong>Why it matters:</strong> flagship AMG identity</li>
+              <li><strong>Signature:</strong> gullwing doors + NA V8</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">03</div>
+          <div class="rank-media" data-lightbox data-title="C63 AMG W204" style="background-image:url('assets/images/c63topview.png')"></div>
+          <div class="rank-body">
+            <h3>C63 AMG (W204)</h3>
+            <p class="rank-desc">
+              The street brawler. Raw V8 power with a chassis that can actually handle it.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 2008–2015</li>
+              <li><strong>Why it matters:</strong> peak “old AMG” feel</li>
+              <li><strong>Signature:</strong> 6.2L V8 attitude</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">04</div>
+          <div class="rank-media" data-lightbox data-title="G63 AMG" style="background-image:url('assets/images/g-63-amg.jpg')"></div>
+          <div class="rank-body">
+            <h3>G-Class (G63 AMG)</h3>
+            <p class="rank-desc">
+              Luxury tank energy. Massive presence, big sound, and a cult status that refuses to die.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> modern generation</li>
+              <li><strong>Why it matters:</strong> icon + lifestyle dominance</li>
+              <li><strong>Signature:</strong> box shape + V8 thunder</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">05</div>
+          <div class="rank-media" data-lightbox data-title="CLS First Gen" style="background-image:url('assets/images/cls63amgs.jpg')"></div>
+          <div class="rank-body">
+            <h3>CLS (First Gen)</h3>
+            <p class="rank-desc">
+              The original four-door coupe that changed the game. Design impact is huge.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 2004–2010</li>
+              <li><strong>Why it matters:</strong> created a whole segment</li>
+              <li><strong>Signature:</strong> coupe roofline + luxury feel</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">06</div>
+          <div class="rank-media" data-lightbox data-title="AMG One" style="background-image:url('assets/images/300 sl gullwing.jpg')"></div>
+          <div class="rank-body">
+            <h3>AMG One</h3>
+            <p class="rank-desc">
+              F1 tech on the road. Overcomplicated, insanely ambitious, and ridiculous in the best way.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 2022+</li>
+              <li><strong>Why it matters:</strong> peak “engineering flex”</li>
+              <li><strong>Signature:</strong> hybrid F1-derived powertrain</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">07</div>
+          <div class="rank-media" data-lightbox data-title="E63 AMG W212" style="background-image:url('assets/images/e63amgw212.jpg')"></div>
+          <div class="rank-body">
+            <h3>E63 AMG (W212 / W213)</h3>
+            <p class="rank-desc">
+              The fast executive sedan. Real speed, real comfort, daily driveable violence.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 2010s</li>
+              <li><strong>Why it matters:</strong> practical performance king</li>
+              <li><strong>Signature:</strong> V8 torque + luxury cabin</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">08</div>
+          <div class="rank-media" data-lightbox data-title="SLR McLaren" style="background-image:url('assets/images/slr1.jpg')"></div>
+          <div class="rank-body">
+            <h3>SLR McLaren</h3>
+            <p class="rank-desc">
+              A weird supercar partnership that somehow worked. Long hood, loud engine, rare energy.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 2003–2010</li>
+              <li><strong>Why it matters:</strong> unique collaboration era</li>
+              <li><strong>Signature:</strong> long-nose super GT</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">09</div>
+          <div class="rank-media" data-lightbox data-title="EQXX Concept" style="background-image:url('assets/images/cl65amg.jpg')"></div>
+          <div class="rank-body">
+            <h3>EQXX (Efficiency Concept)</h3>
+            <p class="rank-desc">
+              The efficiency flex. Designed to prove range and aero tech can be beautiful and functional.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> 2022 concept</li>
+              <li><strong>Why it matters:</strong> future design + efficiency tech</li>
+              <li><strong>Signature:</strong> aero + real-world range philosophy</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="rank-card">
+          <div class="rank-num">10</div>
+          <div class="rank-media" data-lightbox data-title="Maybach S-Class" style="background-image:url('assets/images/1992_mercedes-benz_500e_dsc_5905-1-99963.jpg')"></div>
+          <div class="rank-body">
+            <h3>Maybach S-Class</h3>
+            <p class="rank-desc">
+              Ultra luxury. When Mercedes goes “no limits,” this is where it ends up.
+            </p>
+            <ul class="rank-specs">
+              <li><strong>Era:</strong> modern generation</li>
+              <li><strong>Why it matters:</strong> top-tier luxury benchmark</li>
+              <li><strong>Signature:</strong> rear-seat experience</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SECTION 4: GALLERY COLLECTIONS -->
+    <section class="gallery-section" id="collections">
+      <div class="section-header">
+        <h2>Collections</h2>
+        <p>Smaller themed sets so the page stays organized even when you add 200 photos.</p>
+      </div>
+
+      <div class="collection-grid">
+        <a class="collection-card" href="#">
+          <h3>AMG &amp; Black Series</h3>
+          <p>Track monsters, aero weapons, and V8 history.</p>
+          <span class="muted small">34 photos</span>
+        </a>
+
+        <a class="collection-card" href="#">
+          <h3>Classic Era</h3>
+          <p>Chrome, elegance, and design that never gets old.</p>
+          <span class="muted small">28 photos</span>
+        </a>
+
+        <a class="collection-card" href="#">
+          <h3>Luxury Icons</h3>
+          <p>S-Class, Maybach, and the “boss car” lineup.</p>
+          <span class="muted small">22 photos</span>
+        </a>
+
+        <a class="collection-card" href="#">
+          <h3>Concept &amp; Future Tech</h3>
+          <p>Prototypes, visions, and the next identity.</p>
+          <span class="muted small">19 photos</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 5: BIG CTA -->
+    <section class="gallery-section" id="submit">
+      <div class="section-header">
+        <h2>Submit a Photo</h2>
+        <p>Later we’ll make this real. For now it’s a clean UI placeholder.</p>
+      </div>
+
+      <div class="cta-card cta-card--gallery">
+        <div class="cta-content">
+          <h2>Got a rare Benz photo?</h2>
+          <p>
+            Submit a model suggestion or photo reference and we’ll add it to the archive.
+            This becomes a community feature when the site goes live.
+          </p>
+
+          <form class="cta-form" onsubmit="return false;">
+            <input type="text" placeholder="Car model (e.g. W204 C63 / 300SL / SLR)" />
+            <button type="submit" class="btn-primary">Send</button>
+          </form>
+
+          <p class="cta-small">No spam. Just building a proper museum.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <span class="logo-mark">JB</span>
+        <span class="logo-text">Joe's Bens</span>
+        <p>Unofficial hub for Mercedes-Benz masterpieces, curated for real enthusiasts.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Explore</h4>
+          <a href="models.html">Models</a>
+          <a href="news.html">News</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <a href="index.html#join">Join Garage</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Joe's Bens. Not affiliated with Mercedes-Benz.</span>
+    </div>
+  </footer>
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" data-close></div>
+    <div class="lightbox-panel" role="dialog" aria-modal="true">
+      <button class="lightbox-close" type="button" aria-label="Close" data-close>&#x2715;</button>
+      <button class="lightbox-prev" type="button" aria-label="Previous">&#x2039;</button>
+      <div class="lightbox-media">
+        <img id="lightboxImage" alt="Image preview" />
+        <div class="lightbox-caption">
+          <span id="lightboxTitle"></span>
+          <span id="lightboxIndex"></span>
+        </div>
+      </div>
+      <button class="lightbox-next" type="button" aria-label="Next">&#x203A;</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="index.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="models.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="9" width="22" height="9" rx="2"/><path d="M4 9V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+      <span>Models</span>
+    </a>
+    <a href="news.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h8"/><rect x="2" y="3" width="20" height="18" rx="2"/></svg>
+      <span>News</span>
+    </a>
+    <a href="gallary.html" class="bottom-nav-item active">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <span>Gallery</span>
+    </a>
+    <a href="contact.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></svg>
+      <span>Contact</span>
+    </a>
+  </nav>
+</body>
+</html>

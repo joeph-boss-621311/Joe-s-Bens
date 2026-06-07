@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Joe's Bens | Mercedes-Benz Masterpieces</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <div class="nav-logo">
+      <span class="logo-mark">JB</span>
+      <span class="logo-text">Joe's Bens</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-home active">Home</a>
+      <a href="models.html" class="nav-models">Models</a>
+      <a href="news.html" class="nav-news">News</a>
+      <a href="gallary.html" class="nav-gallery">Gallery</a>
+      <a href="contact.html" class="nav-contact">Contact</a>
+    </nav>
+    
+    <div class="nav-cta">
+      <button class="btn-outline">Sign In</button>
+      <button class="btn-primary">Join Garage</button>
+    </div>
+
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <nav class="drawer-panel">
+      <div class="drawer-header">
+        <div class="nav-logo">
+          <span class="logo-mark">JB</span>
+          <span class="logo-text">Joe's Bens</span>
+        </div>
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">&#x2715;</button>
+      </div>
+      <div class="drawer-links">
+        <a href="index.html" class="drawer-link active">Home</a>
+        <a href="models.html" class="drawer-link">Models</a>
+        <a href="news.html" class="drawer-link">News</a>
+        <a href="gallary.html" class="drawer-link">Gallery</a>
+        <a href="contact.html" class="drawer-link">Contact</a>
+      </div>
+      <div class="drawer-cta">
+        <button class="btn-outline" style="width:100%;justify-content:center;">Sign In</button>
+        <button class="btn-primary" style="width:100%;justify-content:center;">Join Garage</button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <p class="hero-tag">EXCLUSIVE MERCEDES SHOWCASE</p>
+      <h1 class="hero-title">
+        The Evolution of<br />
+        <span>Mercedes-Benz Masterpieces</span>
+      </h1>
+      <p class="hero-subtitle">
+        Explore legendary AMGs, rare concept cars, and future electric icons &mdash; 
+        curated in one premium hub for true Mercedes enthusiasts.
+      </p>
+      <div class="hero-actions">
+        <a href="models.html" class="btn-primary">View Featured Models</a>
+        <a href="news.html" class="btn-ghost">Latest News</a>
+      </div>            
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">120+</span>
+          <span class="stat-label">Models Catalogued</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">25</span>
+          <span class="stat-label">AMG Black Series</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2026</span>
+          <span class="stat-label">Concept Lineup</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image-card">
+      <div class="hero-image-placeholder" data-lightbox data-title="AMG GT Black Series" data-src="assets/images/gtblack2.jpg">
+        <p>Featured: Mercedes-AMG GT Black Series</p>
+      </div>
+      <div class="hero-specs">
+        <div class="spec-row">
+          <span>Engine</span><span>4.0L V8 Bi-Turbo</span>
+        </div>
+        <div class="spec-row">
+          <span>Power</span><span>730 hp</span>
+        </div>
+        <div class="spec-row">
+          <span>0 - 100 km/h</span><span>3.2 s</span>
+        </div>
+        <div class="spec-row">
+          <span>Starting From</span><span>$325,000</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cars Grid -->
+  <section class="section" id="models">
+    <div class="section-header">
+      <h2>Iconic Mercedes Lineup</h2>
+      <p>Handpicked legends &amp; modern beasts from the Mercedes universe.</p>
+    </div>
+
+    <div class="cards-grid">
+      <!-- Card 1 -->
+      <article class="car-card">
+        <div class="car-image1" data-lightbox data-title="Mercedes-AMG C63 W204" data-src="assets/images/c63angw204.jpg"></div>
+        <div class="car-body">
+          <div class="car-header">
+            <h3>Mercedes-AMG C63 W204</h3>
+            <span class="car-tag">Classic AMG</span>
+          </div>
+          <p class="car-desc">
+            A raw V8 sedan with attitude, blending everyday usability with proper AMG chaos.
+          </p>
+          <div class="car-meta">
+            <span>2008 &bull; 6.2L V8</span>
+            <span class="price-est">Est. from $35,000</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="car-card">
+        <div class="car-image2" data-lightbox data-title="Mercedes-Benz SLS AMG" data-src="assets/images/300 sl gullwing.jpg"></div>
+        <div class="car-body">
+          <div class="car-header">
+            <h3>Mercedes-Benz SLS AMG</h3>
+            <span class="car-tag">Gullwing Legend</span>
+          </div>
+          <p class="car-desc">
+            Iconic gullwing doors, naturally aspirated V8, and timeless grand tourer presence.
+          </p>
+          <div class="car-meta">
+            <span>2010 &bull; 6.2L V8</span>
+            <span class="price-est">Est. from $180,000</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="car-card">
+        <div class="car-image3" data-lightbox data-title="Mercedes-AMG GT Black Series" data-src="assets/images/gtblack2.jpg"></div>
+        <div class="car-body">
+          <div class="car-header">
+            <h3>Mercedes-AMG GT Black Series</h3>
+            <span class="car-tag">Track Weapon</span>
+          </div>
+          <p class="car-desc">
+            Hardcore aero, insane lap times, and the peak of AMG engineering brutality.
+          </p>
+          <div class="car-meta">
+            <span>2020 &bull; 4.0L V8</span>
+            <span class="price-est">Est. from $325,000</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+<section class="section featured-video">
+  <h2>Featured Review</h2>
+  <p>Watch a full breakdown of the AMG GT Black Series.</p>
+  <div class="video-box">
+    <div class="video-inner">
+      <video controls>
+        <source src="assets/images/black series.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+
+
+<section class="section history-timeline" id="timeline">
+  <h2 class="timeline-title">Mercedes Evolution Timeline</h2>
+
+  <div class="timeline-container">
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>1886 — The Birth of the Motorwagen</h3>
+        <p>The world's first automobile by Karl Benz sets the foundation for everything.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>1954 — 300SL Gullwing</h3>
+        <p>The iconic lightweight sports car with upward-opening doors captures the world’s attention.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>1999 — AMG Joins Mercedes</h3>
+        <p>AMG officially merges with Mercedes-Benz, creating a new era of performance engineering.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>2010 — SLS AMG</h3>
+        <p>A modern gullwing masterpiece powered by a handcrafted 6.2L V8.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>2020 — AMG GT Black Series</h3>
+        <p>The most extreme AMG ever built, breaking records with insane aerodynamics.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <section class="section mini-gallery" id="gallery">
+  <h2>Photo Gallery</h2>
+  <div class="gallery-grid">
+    <div class="gallery-box" data-lightbox data-title="AMG GT Black Series" style="background-image: url('assets/images/gtblack2.jpg')"></div>
+    <div class="gallery-box" data-lightbox data-title="SLS AMG Black Series" style="background-image: url('assets/images/slsblack2.jpg')"></div>
+    <div class="gallery-box" data-lightbox data-title="C63 W204" style="background-image: url('assets/images/c63angw204.jpg')"></div>
+    <div class="gallery-box" data-lightbox data-title="Mercedes McLaren SLR" style="background-image: url('assets/images/slr1.jpg')"></div>
+  </div>
+</section>
+
+  <!-- News Section -->
+  <section class="section section-news" id="news">
+    <div class="section-header">
+      <h2>Latest Mercedes News</h2>
+      <p>Concept reveals, AMG updates, EV innovations, and more.</p>
+    </div>
+    <div class="news-grid">
+      <article class="news-item">
+        <span class="news-tag">AMG</span>
+        <h3>Next-Gen AMG Hybrid Powertrain Teased</h3>
+        <p>Mercedes-AMG reveals early details on its upcoming performance hybrid platform.</p>
+        <span class="news-meta">2 hours ago &bull; Official Rumors</span>
+      </article>
+      <article class="news-item">
+        <span class="news-tag">EV</span>
+        <h3>EQ Lineup Expands with Performance SUV</h3>
+        <p>The latest electric SUV blends luxury comfort with AMG-inspired dynamics.</p>
+        <span class="news-meta">1 day ago &bull; Press Release</span>
+      </article>
+      <article class="news-item">
+        <span class="news-tag">Concept</span>
+        <h3>Vision Concept Previews Future Flagship Coupe</h3>
+        <p>A glimpse into the possible design language for the next generation halo car.</p>
+        <span class="news-meta">3 days ago &bull; Concept Spotlight</span>
+      </article>
+    </div>
+  </section>
+  <!-- Browse by Category -->
+  <section class="section section-browse" id="browse">
+    <div class="section-header">
+      <h2>Browse by Category</h2>
+      <p>Find the exact Mercedes vibe you want, from daily cruisers to track monsters.</p>
+    </div>
+
+    <div class="browse-chips">
+      <button class="chip active">All Models</button>
+      <button class="chip">AMG Performance</button>
+      <button class="chip">Luxury Sedans</button>
+      <button class="chip">Coupes &amp; Roadsters</button>
+      <button class="chip">SUVs</button>
+      <button class="chip">EV &amp; EQ Lineup</button>
+      <button class="chip">Classics</button>
+    </div>
+
+    <p class="browse-note">
+      *Filter system coming soon &mdash; for now, categories preview the structure your full-stack app will use.
+    </p>
+  </section>
+<!-- AMG Black Series Spotlight -->
+<section class="section section-spotlight" id="spotlight">
+  <div class="section-header">
+    <h2>AMG Black Series Spotlight</h2>
+    <p>Some of the most extreme AMGs ever built, in one curated lane.</p>
+  </div>
+
+  <div class="spotlight-row">
+
+    <!-- Card 1 -->
+    <article class="spotlight-card">
+      <div class="spotlight-media" data-lightbox data-title="C63 AMG Black Series" style="background-image: url('assets/images/c63leftsideview.png');"></div>
+      <div class="spotlight-body">
+        <div class="spotlight-strip">
+          <span>2008</span>
+          <span>Limited Production</span>
+        </div>
+        <h3>C63 AMG Black Series</h3>
+        <p>
+          Widebody aggression, track-ready chassis, and that legendary 6.2L V8 soundtrack.
+        </p>
+        <ul class="spotlight-specs">
+          <li>6.2L V8</li>
+          <li>510 hp</li>
+          <li>RWD</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="spotlight-card">
+      <div class="spotlight-media" data-lightbox data-title="SLS AMG Black Series" style="background-image: url('assets/images/slsblack2.jpg');"></div>
+      <div class="spotlight-body">
+        <div class="spotlight-strip">
+          <span>2013</span>
+          <span>Track Weapon</span>
+        </div>
+        <h3>SLS AMG Black Series</h3>
+        <p>
+          Gullwing madness turned up with aggressive aero, weight savings, and more power.
+        </p>
+        <ul class="spotlight-specs">
+          <li>6.2L V8</li>
+          <li>622 hp</li>
+          <li>315 km/h top speed</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="spotlight-card">
+      <div class="spotlight-media" data-lightbox data-title="AMG GT Black Series" style="background-image: url('assets/images/gtblack2.jpg');"></div>
+      <div class="spotlight-body">
+        <div class="spotlight-strip">
+          <span>2020</span>
+          <span>Ring Destroyer</span>
+        </div>
+        <h3>AMG GT Black Series</h3>
+        <p>
+          Active aero, insane downforce, and record-breaking lap times straight from Affalterbach.
+        </p>
+        <ul class="spotlight-specs">
+          <li>4.0L V8 bi-turbo</li>
+          <li>730 hp</li>
+          <li>0–100 km/h in 3.2s</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+  <!-- Comparison Preview -->
+  <section class="section section-compare" id="compare">
+    <div class="section-header">
+      <h2>Quick Compare</h2>
+      <p>Future tool preview: compare specs side by side before you pick your dream Benz.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-column">
+        <h3>C63 AMG W204</h3>
+        <ul>
+          <li><span>Body style</span><span>Sports Sedan</span></li>
+          <li><span>Engine</span><span>6.2L V8 NA</span></li>
+          <li><span>Power</span><span>451–510 hp</span></li>
+          <li><span>Drive</span><span>RWD</span></li>
+          <li><span>Vibe</span><span>Daily chaos</span></li>
+        </ul>
+      </div>
+
+      <div class="compare-column">
+        <h3>AMG GT Black Series</h3>
+        <ul>
+          <li><span>Body style</span><span>Track-focused Coupe</span></li>
+          <li><span>Engine</span><span>4.0L V8 bi-turbo</span></li>
+          <li><span>Power</span><span>730 hp</span></li>
+          <li><span>Drive</span><span>RWD</span></li>
+          <li><span>Vibe</span><span>Race car energy</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="compare-note">
+      <p>Later, this becomes a full **dynamic comparison tool** with dropdowns, database, and user-selected models.</p>
+    </div>
+  </section>
+  <!-- Join Garage CTA --> 
+<section class="section section-cta" id="join">
+  <div class="cta-card">
+    <div class="cta-content">
+      <h2>Join Joe's Garage</h2>
+      <p>
+        Get curated Mercedes drops, buying tips, and AMG highlights straight to your inbox.
+      </p>
+      <form class="cta-form" onsubmit="return false;">
+        <input type="email" placeholder="Enter your email" />
+        <button type="submit" class="btn-primary">Get Updates</button>
+      </form>
+      <p class="cta-small">
+        No spam. Just clean Benz content and future perks when this goes fully live.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section owner-stories">
+  <h2>Owner Stories</h2>
+  <p>Real Mercedes owners share their experiences.</p>
+
+  <div class="stories-grid">
+    <article class="story-card">
+      <div class="story-tag">AMG Upgrade</div>
+      <h3>“My first AMG”</h3>
+      <p>John upgraded from a C200 to a C63 and never looked back.</p>
+      <span class="story-author">John • C63 AMG Owner</span>
+    </article>
+
+    <article class="story-card">
+      <div class="story-tag">Classic Love</div>
+      <h3>“Built with my dad”</h3>
+      <p>Maria restored a 1971 280SL with her dad. Eight months, countless memories.</p>
+      <span class="story-author">Maria • 280SL Owner</span>
+    </article>
+  </div>
+</section>
+
+<section class="section contact-box">
+  <h2>Contact</h2>
+  <p>Reach out if you want to suggest a car or report an issue.</p>
+
+  <form onsubmit="return false;">
+    <input type="text" placeholder="Your name" />
+    <input type="email" placeholder="Your email" />
+    <textarea placeholder="Your message"></textarea>
+    <button type="button" class="btn-primary">Send</button>
+  </form>
+</section>
+
+  <!-- FAQ -->
+  <section class="section section-faq" id="faq">
+    <div class="section-header">
+      <h2>FAQ</h2>
+      <p>Questions real car nerds actually ask.</p>
+    </div>
+
+    <div class="faq-list">
+      <article class="faq-item">
+        <h3>Is this an official Mercedes-Benz website?</h3>
+        <p>
+          No. Joe's Bens is an independent project made by enthusiasts for enthusiasts.
+          All trademarks belong to Mercedes-Benz AG.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Will I be able to compare any Mercedes model?</h3>
+        <p>
+          That’s the goal. The current page is a design + structure preview before the full-stack 
+          version with live data goes online.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Can I submit my own car?</h3>
+        <p>
+          Yes, that feature is planned. For now, this section shows where owner submissions
+          and feature requests will live.
+        </p>
+      </article>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <span class="logo-mark">JB</span>
+        <span class="logo-text">Joe's Bens</span>
+        <p>Unofficial hub for Mercedes-Benz masterpieces, curated for real enthusiasts.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Explore</h4>
+          <a href="#">Models</a>
+          <a href="#">News</a>
+          <a href="#">AMG Specials</a>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <a href="#">Join Garage</a>
+          <a href="#">Submit a Car</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Joe's Bens. Not affiliated with Mercedes-Benz.</span>
+    </div>
+    
+    <script src="js/main.js"></script>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" data-close></div>
+    <div class="lightbox-panel" role="dialog" aria-modal="true">
+      <button class="lightbox-close" type="button" aria-label="Close" data-close>&#x2715;</button>
+      <button class="lightbox-prev" type="button" aria-label="Previous">&#x2039;</button>
+      <div class="lightbox-media">
+        <img id="lightboxImage" alt="Image preview" />
+        <div class="lightbox-caption">
+          <span id="lightboxTitle"></span>
+          <span id="lightboxIndex"></span>
+        </div>
+      </div>
+      <button class="lightbox-next" type="button" aria-label="Next">&#x203A;</button>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="index.html" class="bottom-nav-item active">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+        <polyline points="9 22 9 12 15 12 15 22"/>
+      </svg>
+      <span>Home</span>
+    </a>
+    <a href="models.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="1" y="9" width="22" height="9" rx="2"/>
+        <path d="M4 9V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/>
+        <circle cx="7" cy="18" r="2"/>
+        <circle cx="17" cy="18" r="2"/>
+      </svg>
+      <span>Models</span>
+    </a>
+    <a href="news.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 6h16M4 10h16M4 14h10M4 18h8"/>
+        <rect x="2" y="3" width="20" height="18" rx="2"/>
+      </svg>
+      <span>News</span>
+    </a>
+    <a href="gallary.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="2"/>
+        <circle cx="8.5" cy="8.5" r="1.5"/>
+        <polyline points="21 15 16 10 5 21"/>
+      </svg>
+      <span>Gallery</span>
+    </a>
+    <a href="contact.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+        <polyline points="22 6 12 13 2 6"/>
+      </svg>
+      <span>Contact</span>
+    </a>
+  </nav>
+</body>
+</html>
